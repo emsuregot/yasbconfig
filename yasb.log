@@ -589,3 +589,868 @@ expected <block end>, but found '<block mapping start>'
 2026-12-10 16:48:34,124 [ERROR] [UpdateChecker] [root/update_service.py:210]: No suitable MSI asset found for preview channel, architecture: x64
 2026-12-10 16:48:34,124 [ERROR] [UpdateChecker] [root/update_service.py:314]: Unexpected error checking for updates: No MSI installer found for x64 architecture
 2026-12-10 16:48:34,124 [WARNING] [UpdateChecker] [root/update_service.py:438]: Background update check failed: No MSI installer found for x64 architecture
+2026-12-10 17:03:00,450 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-10 17:03:00,563 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 17:03:00,608 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-10 17:03:01,047 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 17:03:01,087 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-10 17:03:01,568 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-10 17:03:05,949 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-10 17:03:05,950 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-10 17:03:05,951 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-10 17:03:07,342 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-10 17:03:07,659 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-10 17:03:09,280 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 21296)
+2026-12-10 17:03:09,749 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-10 17:03:09,766 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-10 17:03:09,766 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-10 17:03:09,770 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-10 17:03:09,770 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-10 17:03:09,817 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-10 17:03:10,452 [INFO] [MainThread] [root/open_meteo.py:135]: No saved location for open_meteo. Awaiting user setup.
+2026-12-10 17:04:43,171 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-10 17:04:43,288 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 17:04:43,310 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-10 17:04:43,443 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 17:04:43,459 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-10 17:04:43,540 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-10 17:04:52,519 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-10 17:04:52,521 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-10 17:04:52,522 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-10 17:04:55,791 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-10 17:04:56,204 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-10 17:04:57,944 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-10 17:04:57,959 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-10 17:04:57,959 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-10 17:04:57,963 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-10 17:04:57,963 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-10 17:04:58,018 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-10 17:05:51,917 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-10 17:05:52,034 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 17:05:52,056 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-10 17:05:52,516 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 17:05:52,721 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-10 17:05:52,774 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-10 17:05:57,105 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-10 17:05:57,123 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-10 17:05:57,129 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-10 17:06:00,316 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-10 17:06:01,639 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-10 17:06:01,648 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-10 17:06:01,652 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-10 17:06:01,653 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-10 17:06:01,717 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-10 17:06:30,369 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-10 17:06:30,484 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 17:06:30,497 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-10 17:06:30,578 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 17:06:30,664 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-10 17:06:34,353 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-10 17:06:34,354 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-10 17:06:34,355 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-10 17:06:34,984 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-10 17:06:35,127 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-10 17:06:35,980 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-10 17:06:35,988 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-10 17:06:35,988 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-10 17:06:35,991 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-10 17:06:35,991 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-10 17:06:36,026 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-10 17:18:30,601 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-12-10 17:18:30,614 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-12-10 17:18:30,728 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 17:18:30,829 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 17:18:30,855 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-10 17:18:30,908 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-10 17:18:35,898 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-10 17:18:35,899 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-10 17:18:35,899 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-10 17:18:36,563 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-10 17:18:36,810 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-10 17:18:37,230 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-10 17:18:37,235 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-10 17:18:37,236 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-10 17:18:37,241 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-10 17:18:37,241 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-10 17:18:37,277 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-10 17:19:31,570 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-12-10 17:19:31,570 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-12-10 17:19:31,686 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 17:19:31,730 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 17:19:31,741 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-10 17:19:31,747 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-10 17:19:47,153 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-10 17:19:47,154 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-10 17:19:47,155 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-10 17:19:47,772 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-10 17:19:47,873 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-10 17:19:48,344 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-10 17:19:48,349 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-10 17:19:48,349 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-10 17:19:48,351 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-10 17:19:48,352 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-10 17:19:48,381 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-10 17:20:53,089 [INFO] [MainThread] [root/bar_helper.py:610]: AppBarManager need to re-register 1 bar
+2026-12-10 17:20:53,190 [INFO] [MainThread] [root/bar_helper.py:618]: Re-registered AppBar for status-bar_DISPLAY1_ed867317 (space reservation + fullscreen)
+Windows fatal exception: code 0x800706ba
+
+Thread 0x00002e04 [SystemEventListener] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\enum.py", line ??? in __call__
+  <invalid frame>
+
+Thread 0x000055b8 [Thread-4] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00000a20 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x00002eb4 [Thread-5] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00000ca8 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1024 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00004f44 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 65 in _process_queue
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 58 in run
+
+Thread 0x000027ac [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 175 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1024 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00002dbc [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x000014c0 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1024 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x000010cc [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1024 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Current thread 0x00002c64 (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\application_window.py", line 225 in _is_ghost_uwp_app
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\application_window.py", line 263 in is_taskbar_window
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\window_manager.py", line 566 in _add_window
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\window_manager.py", line 437 in _on_window_redraw
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\window_manager.py", line 336 in handle_shell_hook_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\window_manager.py", line 123 in nativeEventFilter
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+Windows fatal exception: code 0x800706ba
+
+Thread 0x00002e04 [SystemEventListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\event_listener.py", line 93 in run
+
+Thread 0x000055b8 [Thread-4] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00000a20 [HotkeyListener] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\hotkeys.py", line 243 in run
+
+Thread 0x00002eb4 [Thread-5] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00000ca8 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1024 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00004f44 [QueryWorker] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 65 in _process_queue
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\workers.py", line 58 in run
+
+Thread 0x000027ac [IconService] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\src\core\utils\icons\service.py", line 175 in _run_icon_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1024 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x00002dbc [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x000014c0 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1024 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Thread 0x000010cc [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1024 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1082 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.9\x64\Lib\threading.py", line 1044 in _bootstrap
+
+Current thread 0x00002c64 (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\application_window.py", line 225 in _is_ghost_uwp_app
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\application_window.py", line 263 in is_taskbar_window
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\window_manager.py", line 566 in _add_window
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\window_manager.py", line 437 in _on_window_redraw
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\window_manager.py", line 336 in handle_shell_hook_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\taskbar\window_manager.py", line 123 in nativeEventFilter
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-12-10 17:35:41,062 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-10 20:13:02,686 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-10 21:28:45,803 [INFO] [MainThread] [root/bar_manager.py:100]: Screens updated. Re-initialising all bars.
+2026-12-10 21:28:45,840 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of screen update.
+2026-12-10 21:28:45,980 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 21:28:46,506 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 21:28:46,579 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-10 21:28:47,053 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-10 21:29:01,429 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-10 21:29:01,432 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-10 21:29:01,432 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-10 21:29:03,773 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-10 21:29:04,164 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-10 21:29:06,279 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-10 21:29:07,056 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-10 21:29:07,057 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-10 21:29:07,062 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-10 21:29:07,062 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-10 21:29:07,557 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-10 21:30:27,354 [INFO] [MainThread] [root/bar.py:160]: Screen geometry changed. Updating position for bar status-bar on screen SA272
+2026-12-10 21:30:33,855 [INFO] [MainThread] [root/bar.py:160]: Screen geometry changed. Updating position for bar status-bar on screen SA272
+2026-12-10 22:18:10,056 [INFO] [MainThread] [root/bar_manager.py:100]: Screens updated. Re-initialising all bars.
+2026-12-10 22:18:10,074 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of screen update.
+2026-12-10 22:18:10,205 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 22:18:10,878 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 22:18:10,889 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-10 22:18:10,990 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-10 22:18:17,387 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-10 22:18:17,388 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-10 22:18:17,389 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-10 22:18:18,364 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-10 22:18:18,557 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-10 22:18:19,258 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-10 22:18:19,264 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-10 22:18:19,264 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-10 22:18:19,268 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-10 22:18:19,268 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-10 22:18:19,323 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-10 23:43:44,187 [INFO] [MainThread] [root/controller.py:44]: Exiting Application...
+2026-12-10 23:43:44,309 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-10 23:43:44,540 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-10 23:43:44,580 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-10 23:43:44,608 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 07:44:04,778 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 07:44:04,779 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 07:44:04,780 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 07:44:05,979 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 07:44:06,218 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 07:44:06,223 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 07:44:06,223 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 07:44:06,226 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 07:44:06,226 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 07:44:06,284 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 07:44:06,550 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 07:44:11,341 [INFO] [MainThread] [root/utils.py:415]: YASB removed from startup
+2026-12-11 07:44:14,109 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 07:44:14,109 [ERROR] [MainThread] [root/single_instance.py:29]: Another instance of the YASB is already running.
+2026-12-11 07:44:17,872 [INFO] [MainThread] [root/utils.py:401]: YASB added to startup
+2026-12-11 07:44:41,343 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-11 10:01:44,508 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-11 10:25:56,159 [INFO] [MainThread] [root/service.py:233]: Quick Launch rebuilding app list after install/uninstall detected
+2026-12-11 11:05:17,716 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 11:05:17,806 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 11:05:20,269 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 13:45:28,522 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 13:45:28,840 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 13:45:36,801 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 13:46:39,441 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 13:47:49,982 [INFO] [MainThread] [root/controller.py:44]: Exiting Application...
+2026-12-11 13:47:50,096 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 13:47:50,264 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 13:47:50,294 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 13:47:50,433 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 13:49:31,236 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 13:49:31,238 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 13:49:31,239 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 13:49:32,657 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 13:49:32,695 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 13:49:33,021 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 13:49:33,029 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 13:49:33,029 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 13:49:33,071 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 13:49:33,071 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 13:49:33,105 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 13:50:23,893 [INFO] [MainThread] [root/controller.py:44]: Exiting Application...
+2026-12-11 13:50:24,000 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 13:50:24,028 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 13:50:24,029 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 13:50:24,031 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 14:18:12,410 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 14:18:12,412 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 14:18:12,412 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 14:18:13,287 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 14:18:13,438 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 14:18:13,441 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 14:18:13,441 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 14:18:13,443 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 14:18:13,443 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 14:18:13,482 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 14:18:13,661 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 14:53:42,495 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 14:53:42,621 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 14:53:42,643 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 14:53:42,856 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 14:53:42,862 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 14:53:43,122 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 14:53:44,724 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 14:53:44,724 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 14:53:44,725 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 14:53:45,158 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 14:53:50,733 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-12-11 14:53:52,054 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 14:53:52,120 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 14:53:55,511 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 14:53:55,511 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 14:53:55,514 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 14:53:55,514 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 14:53:55,531 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 14:56:30,334 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 14:56:30,445 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 14:56:30,465 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 14:56:30,657 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 14:56:30,662 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 14:56:30,930 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-12-11 14:56:32,537 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 14:56:32,538 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 14:56:32,539 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 14:56:33,073 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Headphone (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 14:56:33,186 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 14:56:33,574 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 14:56:33,578 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 14:56:33,578 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 14:56:33,581 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 14:56:33,581 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 14:56:33,607 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 15:03:21,333 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 16:30:20,471 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 16:30:20,573 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 16:30:20,589 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 16:30:20,700 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 16:30:20,702 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 16:30:20,743 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 16:30:23,083 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 16:30:23,085 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 16:30:23,086 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 16:30:24,306 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 16:30:24,311 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 16:30:24,473 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 16:30:24,734 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 16:30:27,147 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 16:30:27,155 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 16:30:27,155 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 16:30:27,160 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 16:30:27,160 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 16:30:27,188 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 16:30:53,759 [WARNING] [Thread-6] [root/css_processor.py:166]: CSSProcessor: url() references missing file: c:\users\hp\.config\yasb\panda-bear.png
+2026-12-11 16:30:53,762 [WARNING] [MainThread] [root/css_processor.py:166]: CSSProcessor: url() references missing file: C:\Users\HP\.config\yasb\panda-bear.png
+2026-12-11 16:32:32,102 [INFO] [MainThread] [root/controller.py:22]: Reloading Application from tray...
+2026-12-11 16:32:32,204 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 16:32:32,325 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 16:32:32,327 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 16:32:32,420 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 16:32:34,286 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 16:32:34,288 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 16:32:34,289 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 16:32:35,389 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 16:32:35,394 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 16:32:35,564 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 16:32:35,834 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 16:32:36,932 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 16:32:36,942 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 16:32:36,942 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 16:32:36,944 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 16:32:36,945 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 16:32:37,003 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 16:54:29,551 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 16:54:29,666 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 16:54:29,700 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 16:54:29,824 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 16:54:29,829 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 16:54:29,873 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 16:54:32,370 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 16:54:32,372 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 16:54:32,373 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 16:54:33,543 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 16:54:33,592 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 16:54:33,732 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 16:54:33,961 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 16:54:35,389 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 16:54:35,400 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 16:54:35,401 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 16:54:35,406 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 16:54:35,407 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 16:54:35,446 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 16:56:06,087 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 16:56:06,198 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 16:56:06,208 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 16:56:06,254 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 16:56:06,260 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 16:56:06,305 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 16:56:08,086 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 16:56:08,087 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 16:56:08,088 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 16:56:08,725 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 16:56:08,757 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 16:56:08,887 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 16:56:09,076 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 16:56:11,121 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 16:56:11,145 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 16:56:11,145 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 16:56:11,151 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 16:56:11,151 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 16:56:11,182 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 16:57:30,652 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 16:57:30,765 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 16:57:30,776 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 16:57:30,846 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 16:57:30,849 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 16:57:30,854 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 16:57:32,050 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 16:57:32,051 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 16:57:32,051 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 16:57:32,722 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 16:57:32,818 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 16:57:33,004 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 16:57:33,212 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 16:57:34,068 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 16:57:34,076 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 16:57:34,076 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 16:57:34,078 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 16:57:34,079 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 16:57:34,098 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 16:58:54,065 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 16:58:54,178 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 16:58:54,193 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 16:58:54,240 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 16:58:54,243 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 16:58:54,269 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 16:58:55,364 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 16:58:55,365 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 16:58:55,365 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 16:58:55,933 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 16:58:55,934 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 16:58:56,339 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 16:58:56,535 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 16:58:57,506 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 16:58:57,511 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 16:58:57,511 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 16:58:57,516 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 16:58:57,516 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 16:58:57,536 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 19:48:02,889 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 19:48:03,035 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 19:48:03,206 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 19:48:03,557 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 19:48:03,620 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 19:48:04,120 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 19:48:15,535 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 19:48:15,555 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 19:48:15,560 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 19:48:20,163 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 19:48:20,345 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 19:48:21,809 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 19:48:21,826 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 19:48:21,826 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 19:48:21,835 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 19:48:21,835 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 19:48:21,906 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 19:48:31,399 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 19:48:31,506 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 19:48:31,519 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 19:48:31,704 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 19:48:31,708 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 19:48:32,057 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 19:48:36,838 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 19:48:36,841 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 19:48:36,843 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 19:48:38,618 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 19:48:38,707 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 19:48:38,885 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 19:48:39,210 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 19:48:43,765 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 19:48:43,776 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 19:48:43,777 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 19:48:43,782 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 19:48:43,782 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 19:48:43,835 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 19:49:00,756 [INFO] [MainThread] [root/controller.py:22]: Reloading Application from tray...
+2026-12-11 19:49:00,858 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 19:49:00,911 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 19:49:00,920 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 19:49:01,155 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 19:49:03,747 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 19:49:03,748 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 19:49:03,749 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 19:49:05,353 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 19:49:05,577 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 19:49:07,021 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 19:49:07,031 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 19:49:07,032 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 19:49:07,035 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 19:49:07,035 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 19:49:07,116 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 19:50:55,132 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 19:50:55,321 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 19:50:55,471 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 19:50:55,797 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 19:50:55,809 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 19:50:56,579 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 19:50:59,960 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 19:50:59,961 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 19:50:59,962 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 19:51:00,976 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 19:51:01,032 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 19:51:01,165 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 19:51:01,345 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 19:51:02,980 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 19:51:02,989 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 19:51:02,989 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 19:51:02,992 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 19:51:02,993 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 19:51:03,020 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:12:40,876 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:12:40,986 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:12:41,027 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:12:41,160 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:12:41,164 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:12:41,281 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:12:43,585 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:12:43,590 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:12:43,591 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:12:45,090 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:12:45,099 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:12:45,256 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:12:45,471 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:12:46,679 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:12:46,690 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:12:46,690 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:12:46,695 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:12:46,695 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:12:46,764 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:17:22,252 [INFO] [Dummy-8] [root/file_search.py:182]: Everything SDK loaded: C:\Program Files\YASB\lib\Everything64.dll
+2026-12-11 22:17:22,322 [INFO] [Dummy-8] [root/file_search.py:630]: File search: using Windows Search backend (Everything is not running)
+2026-12-11 22:21:26,613 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:21:26,718 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:21:26,738 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:21:26,847 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:21:26,855 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:21:27,094 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:21:28,613 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:21:28,614 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:21:28,615 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:21:29,471 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:21:29,552 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:21:29,675 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:21:29,866 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:21:30,821 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:21:30,830 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:21:30,830 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:21:30,833 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:21:30,833 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:21:30,857 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:23:43,832 [INFO] [MainThread] [root/controller.py:22]: Reloading Application from tray...
+2026-12-11 22:23:43,943 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:23:44,044 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:23:44,064 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:23:44,122 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:23:45,087 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:23:45,087 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:23:45,088 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:23:45,608 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:23:45,628 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:23:45,704 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:23:45,813 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:23:46,469 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:23:46,474 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:23:46,474 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:23:46,476 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:23:46,477 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:23:46,497 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:25:01,970 [INFO] [MainThread] [root/controller.py:22]: Reloading Application from tray...
+2026-12-11 22:25:02,078 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:25:02,111 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:25:02,112 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:25:02,117 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:25:03,282 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:25:03,282 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:25:03,283 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:25:03,860 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:25:03,904 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:25:04,028 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:25:04,216 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:25:04,879 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:25:04,885 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:25:04,885 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:25:04,888 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:25:04,888 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:25:04,909 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:26:09,222 [INFO] [MainThread] [root/controller.py:22]: Reloading Application from tray...
+2026-12-11 22:26:09,326 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:26:09,407 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:26:09,412 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:26:09,427 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:26:10,293 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:26:10,293 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:26:10,294 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:26:10,935 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:26:10,993 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:26:11,147 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:26:11,246 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:26:11,863 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:26:11,869 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:26:11,869 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:26:11,872 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:26:11,873 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:26:11,976 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:28:22,612 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:28:22,721 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:28:22,736 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:28:22,785 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:28:22,788 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:28:22,807 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:28:24,504 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:28:24,506 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:28:24,506 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:28:25,024 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:28:25,040 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:28:25,118 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:28:25,221 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:28:25,874 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:28:25,884 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:28:25,884 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:28:25,886 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:28:25,886 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:28:25,908 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:28:41,974 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:28:42,084 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:28:42,098 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:28:42,157 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:28:42,161 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:28:42,171 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:28:43,356 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:28:43,357 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:28:43,357 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:28:43,969 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:28:43,979 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:28:44,170 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:28:44,280 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:28:45,039 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:28:45,056 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:28:45,056 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:28:45,060 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:28:45,060 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:28:45,080 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:30:26,435 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:30:26,548 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:30:26,559 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:30:26,608 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:30:26,620 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:30:26,760 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:30:28,863 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:30:28,864 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:30:28,864 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:30:29,661 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:30:29,664 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:30:29,761 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:30:29,895 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:30:30,949 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:30:30,973 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:30:30,975 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:30:30,978 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:30:30,978 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:30:31,006 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:30:34,817 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:30:34,925 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:30:34,941 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:30:35,008 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:30:35,014 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:30:35,081 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:30:36,639 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:30:36,640 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:30:36,640 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:30:37,244 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:30:37,246 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:30:37,328 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:30:37,468 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:30:38,360 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:30:38,378 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:30:38,378 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:30:38,382 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:30:38,382 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:30:38,426 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:30:48,923 [ERROR] [MainThread] [root/main.py:128]: Unhandled exception
+Traceback (most recent call last):
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\quick_launch.py", line 472, in keyPressEvent
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\quick_launch.py", line 1357, in _handle_key_press
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\quick_launch.py", line 1385, in _execute_result
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\providers\web_search.py", line 154, in execute
+KeyError: 'google'
+2026-12-11 22:30:48,926 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:31:15,355 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:31:15,356 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:31:15,357 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:31:16,023 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:31:16,112 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:31:16,232 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:31:16,462 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:31:16,911 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:31:16,922 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:31:16,922 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:31:16,925 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:31:16,926 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:31:16,947 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:31:26,494 [ERROR] [MainThread] [root/main.py:128]: Unhandled exception
+Traceback (most recent call last):
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\quick_launch.py", line 472, in keyPressEvent
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\quick_launch.py", line 1357, in _handle_key_press
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\quick_launch.py", line 1385, in _execute_result
+  File "D:\a\yasb\yasb\src\core\widgets\services\quick_launch\providers\web_search.py", line 154, in execute
+KeyError: 'google'
+2026-12-11 22:31:26,495 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:32:47,980 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:32:47,981 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:32:47,981 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:32:48,565 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:32:48,588 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:32:48,665 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:32:48,768 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:32:49,398 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:32:49,404 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:32:49,404 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:32:49,408 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:32:49,408 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:32:49,438 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:33:00,786 [INFO] [Dummy-8] [root/file_search.py:182]: Everything SDK loaded: C:\Program Files\YASB\lib\Everything64.dll
+2026-12-11 22:33:00,825 [INFO] [Dummy-8] [root/file_search.py:630]: File search: using Windows Search backend (Everything is not running)
+2026-12-11 22:34:20,631 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:34:20,747 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:34:20,760 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:34:20,842 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:34:20,845 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:34:20,936 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:34:21,821 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:34:21,823 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:34:21,823 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:34:22,586 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:34:22,647 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:34:22,785 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:34:22,965 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:34:24,253 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:34:24,272 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:34:24,272 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:34:24,277 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:34:24,278 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:34:24,309 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:36:52,473 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:36:52,578 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:36:52,587 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:36:52,689 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:36:52,691 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:36:52,737 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:36:53,875 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:36:53,876 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:36:53,877 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:36:54,549 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:36:54,639 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:36:54,964 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:36:55,102 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:36:56,468 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:36:56,478 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:36:56,483 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:36:56,483 [ERROR] [MainThread] [root/widget_builder.py:118]: Failed to validate widget(s) due to invalid options  - quick_launch
+      home_page:
+      - Input should be a valid boolean, unable to interpret input
+      
+2026-12-11 22:36:56,525 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:36:56,525 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:36:56,550 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:36:56,984 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:36:57,090 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:36:57,106 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:36:57,319 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:36:57,322 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:36:57,323 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-12-11 22:36:59,123 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.8
+2026-12-11 22:36:59,124 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-12-11 22:36:59,125 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-12-11 22:36:59,809 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-12-11 22:36:59,812 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'Speaker (Realtek(R) Audio)' (48000 Hz, 2 ch, 32-bit float)
+2026-12-11 22:36:59,871 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-12-11 22:36:59,994 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-12-11 22:37:01,165 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-12-11 22:37:01,177 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-12-11 22:37:01,177 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-12-11 22:37:01,177 [ERROR] [MainThread] [root/widget_builder.py:118]: Failed to validate widget(s) due to invalid options  - quick_launch
+      home_page:
+      - Input should be a valid boolean, unable to interpret input
+      
+2026-12-11 22:37:01,213 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\hp\.config\yasb
+2026-12-11 22:37:01,214 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-12-11 22:37:01,231 [INFO] [MainThread] [root/update_service.py:442]: Background update checker started
+2026-12-11 22:37:13,856 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-12-11 22:37:13,958 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-12-11 22:37:13,965 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-12-11 22:37:14,004 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-12-11 22:37:14,007 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-12-11 22:37:14,016 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped

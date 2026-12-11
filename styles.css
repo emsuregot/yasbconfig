@@ -707,3 +707,141 @@
     border-radius: 3px;
     height: 4px;
 }
+
+/* ===== Minimal macOS-like look ===== */
+.yasb-bar { background-color: #000000; border-radius: 0; padding: 0; margin: 0; }
+.yasb-bar .widget { padding: 0 7px; margin: 0; }
+.yasb-bar .widget .label,
+.yasb-bar .widget .icon {
+    color: #e8e8ed;
+    font-weight: 500;
+    font-family: "Inter", "Segoe UI", "JetBrainsMono NFP";
+}
+.yasb-bar .widget .icon { font-size: 14px; font-family: "JetBrainsMono NFP"; }
+.yasb-bar .active-window-widget .widget-container .label { color: #ffffff; font-weight: 700; }
+.yasb-bar .media-widget .btn { color: #e8e8ed; }
+.yasb-bar .audio-visualizer-widget .audio-visualizer-canvas { -qproperty-fillbrush: #e8e8ed; }
+.yasb-bar .taskbar-widget .app-container.foreground { background-color: rgba(255, 255, 255, 0.14); border: none; }
+
+/* Panda logo */
+.yasb-bar .home-widget .label {
+    image: url("panda-bear.png");
+    color: transparent;
+    padding: 0;
+    min-width: 24px;
+    max-width: 24px;
+    min-height: 24px;
+    max-height: 24px;
+}
+.home-menu { background-color: rgba(30, 30, 32, 0.85); min-width: 220px; }
+.home-menu .menu-item { color: #f2f2f7; font-family: "Segoe UI"; font-weight: 400; font-size: 13px; padding: 5px 24px 5px 12px; }
+.home-menu .menu-item:hover { background-color: #0a6cff; }
+.home-menu .separator { max-height: 1px; background-color: rgba(255, 255, 255, 0.14); }
+
+/* Control Center */
+.control-center-menu { background-color: rgba(30, 30, 32, 0.75); min-width: 320px; }
+.control-center-menu .section { padding: 10px; margin: 0; }
+.control-center-menu .section .title,
+.control-center-menu .section .subtext,
+.control-center-menu .section .value { color: #f2f2f7; font-family: "Segoe UI"; font-size: 12px; }
+.control-center-menu .section .icon,
+.control-center-menu .section.sliders .source-selector,
+.control-center-menu .section.media .button { color: #f2f2f7; font-family: "Segoe Fluent Icons"; font-weight: 400; font-size: 15px; }
+.control-center-menu .section.quick-actions .button { margin: 0 3px; }
+.control-center-menu .section.quick-actions .button .icon { background-color: rgba(255, 255, 255, 0.1); border-radius: 12px; min-height: 46px; }
+.control-center-menu .section.quick-actions .button.active .icon { background-color: #0a84ff; }
+.control-center-menu .section.quick-actions .button .title { margin: 4px 0 8px 0; }
+.control-center-menu .section.sliders .slider { min-height: 32px; }
+.control-center-menu .section.sliders .slider .icon { min-width: 28px; }
+.control-center-menu .section.sliders .slider .value { min-width: 34px; }
+/* Collapse sliders the hardware doesn't support */
+.control-center-menu .section.sliders .slider.disabled { min-height: 0; max-height: 0; margin: 0; padding: 0; }
+.control-center-menu .section.power .plan-name,
+.control-center-menu .section.power .mode-name { background-color: rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 6px 10px; margin: 0 3px; }
+
+/* Red mic when muted */
+.yasb-bar .microphone-widget.muted .icon,
+.yasb-bar .microphone-widget .icon.muted { color: #ff453a; }
+.microphone-menu { background-color: rgba(30, 30, 32, 0.9); min-width: 280px; }
+.microphone-menu .device { background-color: transparent; border: none; border-radius: 6px; color: #f2f2f7; font-family: "Segoe UI"; padding: 6px 10px; text-align: left; }
+.microphone-menu .device:hover,
+.microphone-menu .device.selected { background-color: rgba(255, 255, 255, 0.12); }
+
+/* Pomodoro */
+.yasb-bar .pomodoro-widget .label.work,
+.yasb-bar .pomodoro-widget .icon.work { color: #ff9f0a; }
+.yasb-bar .pomodoro-widget .label.break,
+.yasb-bar .pomodoro-widget .icon.break { color: #30d158; }
+.yasb-bar .pomodoro-widget .label.paused,
+.yasb-bar .pomodoro-widget .icon.paused { color: #8e8e93; }
+.pomodoro-menu { background-color: rgba(30, 30, 32, 0.8); }
+.pomodoro-menu .header { max-height: 0; }
+.pomodoro-menu .status { font-size: 18px; color: #f2f2f7; font-family: "Segoe UI"; }
+.pomodoro-menu .session { color: #aeaeb2; }
+.pomodoro-menu .button { background-color: rgba(255, 255, 255, 0.12); color: #f2f2f7; border: none; border-radius: 8px; padding: 6px 14px; }
+.pomodoro-menu .button:hover { background-color: rgba(255, 255, 255, 0.22); }
+
+/* ===== Quick Launch: Spotlight style (compact) ===== */
+.quick-launch-popup .container {
+    background-color: rgba(0, 0, 0, 0.72);
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.quick-launch-popup .search {
+    padding: 10px 16px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.quick-launch-popup .search .search-input {
+    font-size: 18px;
+    font-weight: 300;
+}
+.quick-launch-popup .search .search-icon,
+.quick-launch-popup .search .search-submit-icon {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.5);
+    min-width: 16px;
+}
+.quick-launch-popup .search .loader-line { color: #016564; }
+.quick-launch-popup .search .prefix {
+    background: #016564;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.quick-launch-popup .results { padding: 6px 8px; }
+.quick-launch-popup .results-list-view {
+    font-size: 13px;
+}
+.quick-launch-popup .results-list-view .description {
+    font-size: 10px;
+}
+.quick-launch-popup .results-list-view .separator {
+    font-size: 11px;
+    padding: 2px 0 2px 10px;
+}
+.quick-launch-popup .results-list-view::item {
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+.quick-launch-popup .results-list-view::item:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+.quick-launch-popup .results-list-view::item:selected {
+    background-color: #016564;
+}
+.quick-launch-popup .results-empty-text {
+    font-size: 16px;
+}
+
+.quick-launch-popup .preview {
+    border-left: 1px solid rgba(0, 0, 0, 0.08);
+}
+.quick-launch-popup .preview .preview-text,
+.quick-launch-popup .preview .preview-image {
+    border-radius: 10px;
+}
+.quick-launch-popup .preview.edit .preview-line-edit,
+.quick-launch-popup .preview.edit .preview-text-edit,
+.quick-launch-popup .preview.edit .preview-btn {
+    border-radius: 8px;
+}

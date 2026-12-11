@@ -7,15 +7,16 @@ komorebi:
   stop_command: "komorebic stop"
   reload_command: "komorebic stop && komorebic start"
 
+
 bars:
   status-bar:
     enabled: true
-    screens: ['*']
+    screens: ['*'] 
     class_name: "yasb-bar"
     alignment:
       position: "top"
     blur_effect:
-      enabled: false
+      enabled: false 
       dark_mode: false
       round_corners: false
       border_color: None
@@ -24,262 +25,241 @@ bars:
       windows_app_bar: true
     dimensions:
       width: "100%"
-      height: 26
+      height: 34
     padding:
-      top: 6
-      left: 8
-      bottom: 2
-      right: 8
+      top: 0
+      left: 0
+      bottom: 0
+      right: 0
     widgets:
-      left: ["quick_launch", "taskbar", "active_window"]
+      left: ["apple_menu","quick_launch","taskbar", "active_window"]
       center: ["clock"]
-      right: ["audio_visualizer", "media", "volume", "power_menu"]
+      right: ["audio_visualizer","media","pomodoro","microphone","volume","battery","control_center","power_menu"]
 
 widgets:
   quick_launch:
     type: "yasb.quick_launch.QuickLaunchWidget"
     options:
       label: "<span>\uf002</span>"
-      search_placeholder: "Search anything..."
+      search_placeholder: "Search apps, files, math, anything..."
       max_results: 30
       show_icons: true
-      icon_size: 32
-
+      icon_size: 24
+      home_page: true         # set true for provider shortcut tiles when the box is empty
+      compact_mode: false       # starts as just the search bar, expands when you type
+      compact_text: true       # one line per result, more fit on screen
       providers:
         apps:
           enabled: true
           prefix: "*"
           priority: 0
-
+          show_recent: true
+          max_recent: 5
+        bookmarks:
+          enabled: true
+          prefix: ":bm"        # type :bm github to search bookmarks
+          priority: 1
+          browser: "all"       # or "chrome", "edge", "brave", "firefox", "vivaldi", "zen"
+          profile: "Default"
         web_search:
           enabled: true
           prefix: "*"
-          priority: 1
+          priority: 2
           engine: "google"
-          remove_engines:
-            - "bing"
-            - "brave"
-            - "duckduckgo"
-            - "wikipedia"
-            - "github"
-            - "youtube"
-            - "reddit"
-            - "stackoverflow"
-            - "x"
-
+          remove_engines: ["bing", "brave", "duckduckgo", "wikipedia", "github", "reddit", "stackoverflow", "x"]
+        calculator:        {enabled: true, prefix: "=",   priority: 3}
+        unit_converter:    {enabled: true, prefix: "~",   priority: 4}
+        currency:          {enabled: true, prefix: "$",   priority: 5}
+        clipboard_history: {enabled: true, prefix: ":cb",  priority: 6, max_items: 30}
+        file_search:       {enabled: true, prefix: "/",   priority: 7, backend: "auto", show_path: true, show_preview: true}
+        window_switcher:   {enabled: true, prefix: ":win", priority: 8}
+        kill_process:      {enabled: true, prefix: "!",   priority: 9}
+        settings:          {enabled: true, prefix: "@",   priority: 10}
+        system_commands:   {enabled: true, prefix: ">",   priority: 11}
+        snippets:          {enabled: true, prefix: ";",   priority: 12}
+        emoji:             {enabled: true, prefix: ":emoji", priority: 13}
+        color:             {enabled: true, prefix: ":color",  priority: 14}
+        dev_tools:         {enabled: true, prefix: ":dev", priority: 15}
+        world_clock:       {enabled: true, prefix: ":tz",  priority: 16}
+        ip_info:           {enabled: true, prefix: ":ip",  priority: 17}
+        port_viewer:       {enabled: true, prefix: ":pv",  priority: 18}
+        windows_terminal:  {enabled: true, prefix: ":wt",  priority: 19}
+        vscode:            {enabled: true, prefix: ":vsc", priority: 20}
       popup:
-        width: 720
-        height: 480
+        width: 620
+        height: 400
         blur: true
         round_corners: true
         round_corners_type: "normal"
-        border_color: "system"
+        border_color: "None"
         dark_mode: true
       callbacks:
         on_left: "toggle_quick_launch"
       keybindings:
         - keys: "alt+space"
           action: "toggle_quick_launch"
-
   media:
-    type: "yasb.media.MediaWidget"
-    options:
-      label: "{title} - {artist}"
-      label_alt: "{title}"
-      hide_empty: true
-      callbacks:
-        on_left: "toggle_media_menu"
-        on_middle: "toggle_play_pause"
-        on_right: "toggle_label"
-      max_field_size:
-        label: 16
-        label_alt: 16
-      show_thumbnail: true
-      controls_only: false
-      controls_left: false
-      controls_hide: true
-      thumbnail_edge_fade: true
-      thumbnail_padding: 32
-      scrolling_label:
-        enabled: true
-        update_interval_ms: 50
-        style: "left"
-        separator: " "
-        label_padding: 2
-        ease_slope: 20
-        ease_pos: 0.8
-        ease_min: 0.5
-      icons:
-        prev_track: "\ue892"
-        next_track: "\ue893"
-        play: "\ue768"
-        pause: "\ue769"
-      media_menu:
-        blur: true
-        round_corners: true
-        round_corners_type: "normal"
-        border_color: "None"
-        alignment: "right"
-        direction: "down"
-        offset_top: 6
-        offset_left: 0
-        thumbnail_corner_radius: 4
-        thumbnail_size: 80
-        max_title_size: 60
-        max_artist_size: 20
-        show_source: true
-      media_menu_icons:
-        play: "\ue768"
-        pause: "\ue769"
-        prev_track: "\ue892"
-        next_track: "\ue893"
+      type: "yasb.media.MediaWidget"
+      options:
+        label: "{title} - {artist}"
+        label_alt: "{title}"
+        hide_empty: true
+        callbacks:
+          on_left: "toggle_media_menu"
+          on_middle: "toggle_play_pause"
+          on_right: "toggle_label"
+        max_field_size:
+          label: 16
+          label_alt: 16
+        show_thumbnail: true
+        controls_only: false
+        controls_left: false
+        controls_hide: true
+        thumbnail_edge_fade: true
+        thumbnail_padding: 32
+        scrolling_label:
+          enabled: true
+          update_interval_ms: 50
+          style: "left"
+          separator: " "
+          label_padding: 2
+          ease_slope: 20
+          ease_pos: 0.8
+          ease_min: 0.5
+        icons:
+          prev_track: "\ue892"
+          next_track: "\ue893"
+          play: "\ue768"
+          pause: "\ue769"
+        media_menu:
+          blur: true
+          round_corners: true
+          round_corners_type: "normal"
+          border_color: "None"
+          alignment: "right"
+          direction: "down"
+          offset_top: 6
+          offset_left: 0
+          thumbnail_corner_radius: 4
+          thumbnail_size: 80
+          max_title_size: 60
+          max_artist_size: 20
+          show_source: true
+        media_menu_icons:
+          play: "\ue768"
+          pause: "\ue769"
+          prev_track: "\ue892"
+          next_track: "\ue893"
 
   clock:
-    type: "yasb.clock.ClockWidget"
-    options:
-      label: "{%H:%M:%S}"
-      label_alt: "{%a, %d %b %H:%M:%S}"
-      timezones: []
-
+      type: "yasb.clock.ClockWidget"
+      options:
+        label: "{%a %d %b  %#H:%M}"
+        label_alt: "{%a, %d %b %H:%M:%S}"
+        timezones: [] #Looking up time zone info from registry
   komorebi_workspaces:
-    type: "komorebi.workspaces.WorkspaceWidget"
-    options:
-      label_offline: "\u26a1 Offline"
-      label_workspace_btn: "\udb81\udc3d"
-      label_workspace_active_btn: ""
-      label_workspace_populated_btn: "\udb81\udc3e"
-      label_default_name: "{index}"
-      label_zero_index: false
-      hide_empty_workspaces: false
-      hide_if_offline: false
-
+      type: "komorebi.workspaces.WorkspaceWidget"
+      options:
+          label_offline: "\u26a1 Offline"
+          label_workspace_btn: "\udb81\udc3d"
+          label_workspace_active_btn: ""
+          label_workspace_populated_btn: "\udb81\udc3e"
+          label_default_name: "{index}"
+          label_zero_index: false
+          hide_empty_workspaces: false
+          hide_if_offline: false
   komorebi_active_layout:
-    type: "komorebi.active_layout.ActiveLayoutWidget"
-    options:
-      hide_if_offline: true
-      label: "{icon}"
-      layouts:
-        - "bsp"
-        - "columns"
-        - "rows"
-        - "grid"
-        - "vertical_stack"
-        - "horizontal_stack"
-        - "ultrawide_vertical_stack"
-        - "right_main_vertical_stack"
-      layout_icons:
-        bsp: "BSP"
-        columns: "COLS"
-        rows: "ROWS"
-        grid: "GRID"
-        vertical_stack: "V-STACK"
-        horizontal_stack: "H-STACK"
-        ultrawide_vertical_stack: "W-STACK"
-        right_main_vertical_stack: "RMV-STACK"
-        monocle: "MONOCLE"
-        maximized: "MAX"
-        floating: "FLOATING"
-        paused: "PAUSED"
-      callbacks:
-        on_left: "next_layout"
-        on_middle: "toggle_monocle"
-        on_right: "prev_layout"
+      type: "komorebi.active_layout.ActiveLayoutWidget"
+      options:
+        hide_if_offline: true
+        label: "{icon}"
+        layouts: ['bsp', 'columns', 'rows', 'grid', 'vertical_stack', 'horizontal_stack', 'ultrawide_vertical_stack','right_main_vertical_stack']
+        layout_icons:
+          bsp: "BSP"
+          columns: "COLS"
+          rows: "ROWS"
+          grid: "GRID"
+          vertical_stack: "V-STACK"
+          horizontal_stack: "H-STACK"
+          ultrawide_vertical_stack: "W-STACK"
+          right_main_vertical_stack: "RMV-STACK"
+          monocle: "MONOCLE"
+          maximized: "MAX"
+          floating: "FLOATING"
+          paused: "PAUSED"
+        callbacks:
+          on_left: 'next_layout'
+          on_middle: 'toggle_monocle'
+          on_right: 'prev_layout'
 
   volume:
-    type: "yasb.volume.VolumeWidget"
-    options:
-      label: "<span>{icon}</span> {level}"
-      label_alt: "{volume}"
-      icons:
-        - "\ueee8"
-        - "\uf026"
-        - "\uf027"
-        - "\uf027"
-        - "\uf028"
-      callbacks:
-        on_right: "exec cmd.exe /c start ms-settings:sound"
-
+      type: "yasb.volume.VolumeWidget"
+      options:
+        label: "<span>{icon}</span> {level}"
+        label_alt: "{volume}"
+        icons:
+          - "\ueee8"  # Icon for muted
+          - "\uf026"  # Icon for 0-10% volume
+          - "\uf027"  # Icon for 11-30% volume
+          - "\uf027"  # Icon for 31-60% volume
+          - "\uf028"  # Icon for 61-100% volume
+        callbacks:
+          on_right: "exec cmd.exe /c start ms-settings:sound"
   power_menu:
-    type: "yasb.power_menu.PowerMenuWidget"
-    options:
-      label: "\uf011"
-      uptime: true
-      blur: false
-      blur_background: true
-      animation_duration: 250
-      button_row: 5
-      buttons:
-        signout: ["\udb80\udf43", "Sign out"]
-        shutdown: ["\uf011", "Shut Down"]
-        restart: ["\uead2", "Restart"]
-        hibernate: ["\uf28e", "Hibernate"]
-        cancel: ["\udb81\udf3a", "Cancel"]
-
+      type: "yasb.power_menu.PowerMenuWidget"
+      options:
+        label: "\uf011"
+        uptime: True
+        blur: False
+        blur_background: True
+        animation_duration: 250 # Milisecond 
+        button_row: 5 # Number of buttons in row, min 1 max 5
+        buttons:
+          signout: ["\udb80\udf43","Sign out"]
+          shutdown: ["\uf011","Shut Down"]
+          restart: ["\uead2","Restart"]
+          hibernate: ["\uf28e","Hibernate"]
+          cancel: ["\udb81\udf3a","Cancel"]
   custom_button:
-    type: "yasb.custom.CustomWidget"
-    options:
-      label: "<span>\udb80\udf5c</span>"
-      label_alt: "<span>\udb80\udf5c</span>"
-      class_name: "start-menu"
-      callbacks:
-        on_left: "exec start_menu"
-
-  active_window:
-    type: "yasb.active_window.ActiveWindowWidget"
-    options:
-      label: "{win[title]}"
-      label_alt: ""
-      label_no_window: ""
-      label_icon: false
-      label_icon_size: 12
-      max_length: 30
-      max_length_ellipsis: "..."
-      monitor_exclusive: true
-      rewrite:
-        - pattern: "^(.+?)\\.exe$"
-          replacement: "\\1"
-          case: lower
-
-        - pattern: "\\bStudio\\b"
-          replacement: "STUDIO"
-
-        - pattern: "(.*)YASB Reborn -(.*)$"
-          replacement: "🌎 \\2"
-
+      type: "yasb.custom.CustomWidget"
+      options:
+        label: "<span>\udb80\udf5c</span>"
+        label_alt: "<span>\udb80\udf5c</span>"
+        class_name: "start-menu"
+        callbacks:
+          on_left: "exec start_menu"
   battery:
-    type: "yasb.battery.BatteryWidget"
-    options:
-      label: "<span>{icon}</span>{percent}%"
-      label_alt: "{icon} {percent}% | time: {time_remaining}"
-      charging_options:
-        icon_format: "{charging_icon}"
-
+      type: "yasb.battery.BatteryWidget"
+      options:
+        label: "{percent}% <span>{icon}</span>"
+        hide_unsupported: true  # hidden on PCs with no battery
+        label_alt: "{icon} {percent}% | time: {time_remaining}"
+        charging_options:
+          icon_format: "{charging_icon}"
   language:
-    type: "yasb.language.LanguageWidget"
-    options:
-      label: "{lang[language_code]}"
-      label_alt: "{lang[full_name]}"
-      update_interval: 1
-      callbacks:
-        on_left: "toggle_label"
-        on_middle: "do_nothing"
-        on_right: "do_nothing"
-
+      type: "yasb.language.LanguageWidget"
+      options:
+        label: "{lang[language_code]}"
+        label_alt: "{lang[full_name]}"
+        update_interval: 1
+        callbacks:
+          on_left: "toggle_label"
+          on_middle: "do_nothing"
+          on_right: "do_nothing"
   memory:
-    type: "yasb.memory.MemoryWidget"
-    options:
-      label: "<span>\uf4bc</span> {virtual_mem_free}/{virtual_mem_total}"
-      label_alt: "<span>\uf4bc</span> VIRT: {virtual_mem_percent}% SWAP: {swap_mem_percent}%"
-      update_interval: 5000
-      callbacks:
-        on_left: "toggle_label"
-        on_middle: "do_nothing"
-        on_right: "do_nothing"
-      memory_thresholds:
-        low: 25
-        medium: 50
-        high: 90
-
+      type: "yasb.memory.MemoryWidget"
+      options:
+        label: "<span>\uf4bc</span> {virtual_mem_free}/{virtual_mem_total}"
+        label_alt: "<span>\uf4bc</span> VIRT: {virtual_mem_percent}% SWAP: {swap_mem_percent}%"
+        update_interval: 5000
+        callbacks:
+          on_left: 'toggle_label'
+          on_middle: 'do_nothing'
+          on_right: 'do_nothing'
+        memory_thresholds:
+          low: 25
+          medium: 50
+      high: 90
   wifi:
     type: "yasb.wifi.WifiWidget"
     options:
@@ -290,10 +270,9 @@ widgets:
         on_left: "exec cmd.exe /c start ms-settings:network"
         on_middle: "do_nothing"
         on_right: "toggle_label"
-
   obs:
     type: "yasb.obs.ObsWidget"
-    options:
+    options:  
       connection:
         host: "193.147.0.101"
         port: 4400
@@ -304,6 +283,21 @@ widgets:
         paused: "\ueba7"
       hide_when_not_recording: true
       blinking_icon: true
+
+
+  active_window:
+    type: "yasb.active_window.ActiveWindowWidget"
+    options:
+      label: "{win[title]}"
+      max_length: 30
+      max_length_ellipsis: "..."
+      label_no_window: "Desktop"
+      label_icon: false
+      monitor_exclusive: true
+      rewrite:
+        # "Page title - Google Chrome" -> "Google Chrome"
+        - pattern: "^.*\\s[-\u2013\u2014|]\\s(.+)$"
+          replacement: "\\1"
 
   taskbar:
     type: "yasb.taskbar.TaskbarWidget"
@@ -325,6 +319,7 @@ widgets:
         processes: []
         titles: []
         classes: []
+
 
   audio_visualizer:
     type: "yasb.audio_visualizer.AudioVisualizerWidget"
@@ -353,3 +348,88 @@ widgets:
         count: 24
         size: 2
         gap: 4
+
+  apple_menu:
+    type: "yasb.home.HomeWidget"
+    options:
+      label: "\u2800"  # blank; the panda is drawn by styles.css
+      blur: true
+      alignment: "left"
+
+  control_center:
+    type: "yasb.control_center.ControlCenterWidget"
+    options:
+      label: "<span>\uf1de</span>"
+      sections_order: ["quick_actions", "sliders", "power", "media"]
+      popup:
+        blur: true
+        round_corners: true
+        alignment: "right"
+        direction: "down"
+        offset_top: 6
+      sections:
+        quick_actions:
+          columns: 3
+          actions:
+            - {id: "toggle_mic_mute", label: "Mic Mute", icon: "\uF781"}
+            - {id: "network", label: "Network", icon: "\uE774", command: "ms-settings:network"}
+            - {id: "bluetooth", label: "Bluetooth", icon: "\uE702", command: "ms-settings:bluetooth"}
+            - {id: "toggle_dnd", label: "Focus", icon: "\uE708"}
+            - {id: "toggle_mute", label: "Mute", icon: "\uE74F"}
+            - {id: "toggle_theme", label: "Theme", icon: "\uE793"}
+            - {id: "screenshot", label: "Screenshot", icon: "\uE722"}
+        sliders:
+          brightness: {show_slider: true, icon: "\uE706"}
+          volume: {show_slider: true, icon: "\uE767", show_source_selector: true}
+          microphone: {show_slider: true, icon: "\uE720", show_source_selector: true}
+
+  microphone:
+    type: "yasb.microphone.MicrophoneWidget"
+    options:
+      label: "<span>{icon}</span>"
+      label_alt: "<span>{icon}</span> {level}"
+      icons: {normal: "\uf130", muted: "\uf131"}
+      callbacks:
+        on_left: "toggle_mute"
+        on_middle: "toggle_label"
+        on_right: "toggle_mic_menu"  # pick the input device
+      keybindings:
+        - keys: "alt+m"
+          action: "toggle_mute"
+
+  pomodoro:
+    type: "yasb.pomodoro.PomodoroWidget"
+    options:
+      label: "<span>{icon}</span> {remaining}"
+      label_alt: "<span>{icon}</span> {session}/{total_sessions} {status}"
+      work_duration: 25
+      break_duration: 5
+      long_break_duration: 15
+      long_break_interval: 4
+      auto_start_breaks: true
+      auto_start_work: false
+      sound_notification: true
+      show_notification: true
+      progress_bar:
+        enabled: true
+        progress_type: "circular"
+        size: 18
+        thickness: 3
+        color: ["#ff375f", "#ff9f0a", "#30d158"]
+        background_color: "#3a3a3c"
+        position: "left"
+        animation: true
+      menu:
+        blur: true
+        alignment: "right"
+        circle_size: 170
+        circle_thickness: 10
+        circle_work_progress_color: "#ff9f0a"
+        circle_break_progress_color: "#30d158"
+      callbacks:
+        on_left: "toggle_menu"
+        on_right: "toggle_timer"
+        on_middle: "reset_timer"
+      keybindings:
+        - keys: "alt+p"
+          action: "toggle_timer"
